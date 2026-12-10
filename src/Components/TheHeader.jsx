@@ -1,13 +1,40 @@
 import clsx from "clsx";
+import { useEffect, useRef } from "react";
 import { MdTableRows } from "react-icons/md";
+
+import useActiveSection from "../hooks/useActiveSection";
 
 const TheHeader = ({
   headerLinks,
   showDropDownHeader,
   setShowDropDownHeader,
 }) => {
+  const headerRef = useRef(null);
+  const activeId = useActiveSection(headerLinks);
+
+  // Share the real header height with CSS (scroll-padding-top) and the scroll spy,
+  // so anchor links always stop right below the header on every screen size
+  useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+
+    const setHeight = () => {
+      document.documentElement.style.setProperty(
+        "--header-height",
+        `${header.offsetHeight}px`,
+      );
+    };
+
+    setHeight();
+    const observer = new ResizeObserver(setHeight);
+    observer.observe(header);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <header className="fixed top-0 right-0 left-0 z-10 flex w-full justify-around backdrop-blur-[30px] max-md:justify-between upto-655:px-4">
+    <header
+      ref={headerRef}
+      className="fixed top-0 right-0 left-0 z-10 flex w-full justify-around backdrop-blur-[30px] max-md:justify-between upto-655:px-4">
       <div className="p-4 text-[1.1rem] font-bold text-cloud hover:scale-108 max-md:pr-0 from-1537:text-[2rem]">
         <span className="text-lavender">Saeed</span> Al-Haj Hussein
       </div>
@@ -36,7 +63,13 @@ const TheHeader = ({
           <a
             key={link}
             href={`#${link}`}
-            className="h-[98%] border-b-[0.1rem] border-b-transparent p-4 px-2.5 text-[1.1rem] font-bold text-cloud hover:border-b-lavender hover:text-lavender from-1537:text-[2rem] upto-655:transition-all upto-655:duration-400 upto-655:ease-in-out upto-655:last:hover:border-transparent"
+            aria-current={activeId === link ? "location" : undefined}
+            className={clsx(
+              "h-[98%] text-[1.1rem] font-bold p-4 px-2.5 upto-655:transition-all upto-655:duration-400 upto-655:ease-in-out border-b-[0.1rem] upto-655:last:hover:border-transparent hover:border-b-lavender hover:text-lavender from-1537:text-[2rem]",
+              activeId === link
+                ? "border-b-lavender text-lavender"
+                : "border-b-transparent text-cloud",
+            )}
           >
             {link}
           </a>

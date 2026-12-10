@@ -57,6 +57,8 @@
 
   html {
     scroll-behavior: smooth;
+    /* Anchor links stop right below the fixed header (height is set by TheHeader) */
+    scroll-padding-top: var(--header-height, 4rem);
   }
 
   #root {
