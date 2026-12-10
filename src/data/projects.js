@@ -5,8 +5,35 @@ import carpentry from "../assets/images/screenshots/archi-carpenter-screenshot.j
 import rennello from "../assets/images/screenshots/rennello-screenshot.jpg";
 import zmovie from "../assets/images/screenshots/zmovie-screenshot.jpg";
 import landing from "../assets/images/screenshots/menu-landing-screenshot.jpg";
+import narenj from "../assets/images/screenshots/narenj-menu-screenshot.jpg";
 
 const projectsList = [
+  {
+    id: "narenj-menu",
+    title: "Narenj",
+    subtitle: "QR Digital Menu with WhatsApp Ordering",
+    teamSize: null,
+    src: narenj,
+    live: "https://sa3ed-031.github.io/narenj-menu/",
+    code: null,
+    tech: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind",
+      "Motion",
+      "GitHub Actions",
+    ],
+    description:
+      "QR digital menu for a café concept: customers scan the table's QR code, browse the menu and send their order straight to the café's WhatsApp. Built on my own reusable menu template that I use for client menus.",
+    highlights: [
+      "Cart with dine-in, pickup and delivery orders, sent as a formatted WhatsApp message with table number and notes",
+      "One template, many cafés: menu data, theme colors, fonts and brand assets come from typed config files",
+      "Swipe-to-close cart sheet, auto-centering category tabs and reduced-motion support",
+      "Full Arabic RTL identity with local fonts, optimized WebP photos and Open Graph preview",
+    ],
+    featured: true,
+  },
   {
     id: "landing-template",
     title: "Landing Template",

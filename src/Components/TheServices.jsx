@@ -36,10 +36,10 @@ const ServiceBox = ({ title, description, index }) => {
           : "from-1537:bg-indigo-brand upto-616:bg-indigo-brand",
       )}
     >
-      <h4 className="text-[1.8rem] font-extrabold from-1537:text-[3.2rem] upto-768:text-[1.6rem] upto-492:text-[1.4rem]">
+      <h4 className="text-[1.8rem] font-bold from-1537:text-[3.2rem] upto-768:text-[1.6rem] upto-492:text-[1.4rem]">
         {title}
       </h4>
-      <p className="text-[1.1rem] leading-[1.6] font-semibold from-1537:text-[2rem] upto-768:text-[1rem] upto-492:text-[0.95rem]">
+      <p className="text-[1.1rem] leading-[1.6] font-normal from-1537:text-[2rem] upto-768:text-[1rem] upto-492:text-[0.95rem]">
         {description}
       </p>
     </div>

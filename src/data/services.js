@@ -1,23 +1,23 @@
 const servicesList = [
   {
-    title: "Responsive Web Design",
+    title: "QR Digital Menus",
     description:
-      "I build websites that look and work great on every screen size, from mobile to desktop. My carpentry company site, for example, adapts smoothly across devices without losing its visual identity..",
+      "A mobile menu for restaurants and cafés that customers open by scanning a QR code at the table, in your colors and logo, with orders sent straight to your WhatsApp, like my Narenj café demo.",
   },
   {
-    title: "Frontend Development",
+    title: "Landing Pages",
     description:
-      "I develop clean, component-based interfaces using React.js, with a focus on organized project structure and reusable logic. My Next.js landing page template reflects this.",
+      "Fast, focused landing pages for a product, service or business, in Arabic or English, built with Next.js and TypeScript on my own reusable template, then deployed and ready to share.",
   },
   {
-    title: "Landing Pages Design",
+    title: "Business & Portfolio Websites",
     description:
-      "I design focused, conversion-oriented landing pages that communicate a brand's value clearly and quickly, like the homepage I built for a carpentry business, designed to highlight expertise and build trust from the first scroll.",
+      "Responsive multi-page websites that present a business or a personal brand clearly on every screen, with contact forms, maps, animations and SEO-ready pages.",
   },
   {
-    title: "Portfolio Websites",
+    title: "Figma to React",
     description:
-      "I create stunning personal and professional portfolio sites that showcase work effectively, including interactive elements like contact forms integrated with services such as emailjs, as seen in my own portfolio.",
+      "I turn Figma designs into clean, reusable React and TypeScript components with Tailwind CSS, matching the design on every screen size, and handle deploy and domain setup.",
   },
 ];
 

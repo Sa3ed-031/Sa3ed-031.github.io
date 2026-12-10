@@ -1,6 +1,11 @@
 import clsx from "clsx";
 import { FaGithub } from "react-icons/fa6";
-import { RiFacebookBoxFill, RiLinkedinBoxFill } from "react-icons/ri";
+import {
+  RiFacebookBoxFill,
+  RiInstagramFill,
+  RiLinkedinBoxFill,
+  RiTelegram2Fill,
+} from "react-icons/ri";
 
 // Remix's square logos sit on the same 24px grid as the old MUI icons, so they fill the circle the same way
 const homeLinks = [
@@ -11,10 +16,16 @@ const homeLinks = [
   },
   { name: "GitHub", url: "https://github.com/Sa3ed-031", Icon: FaGithub },
   {
-    name: "Facebook",
-    url: "https://www.facebook.com/saed.alhajhosen",
+    name: "Sa3ed Lab on Facebook",
+    url: "https://www.facebook.com/Sa3ed.lab",
     Icon: RiFacebookBoxFill,
   },
+  {
+    name: "Sa3ed Lab on Instagram",
+    url: "https://www.instagram.com/sa3ed.lab",
+    Icon: RiInstagramFill,
+  },
+  { name: "Telegram", url: "https://t.me/sa3ed_dev", Icon: RiTelegram2Fill },
 ];
 
 // Hover effect (and small-phone size in the hero) per place the links appear
