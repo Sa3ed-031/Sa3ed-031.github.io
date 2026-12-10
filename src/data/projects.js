@@ -6,6 +6,7 @@ import rennello from "../assets/images/screenshots/rennello-screenshot.jpg";
 import zmovie from "../assets/images/screenshots/zmovie-screenshot.jpg";
 import landing from "../assets/images/screenshots/menu-landing-screenshot.jpg";
 import narenj from "../assets/images/screenshots/narenj-menu-screenshot.jpg";
+import education from "../assets/images/screenshots/education-landing-screenshot.jpg";
 
 const projectsList = [
   {
@@ -31,6 +32,25 @@ const projectsList = [
       "One template, many cafés: menu data, theme colors, fonts and brand assets come from typed config files",
       "Swipe-to-close cart sheet, auto-centering category tabs and reduced-motion support",
       "Full Arabic RTL identity with local fonts, optimized WebP photos and Open Graph preview",
+    ],
+    featured: true,
+  },
+  {
+    id: "education-landing",
+    title: "Al-Noor Institute",
+    subtitle: "Figma to React Landing Page",
+    teamSize: null,
+    src: education,
+    live: "https://sa3ed-031.github.io/education-landing-react/",
+    code: "https://github.com/Sa3ed-031/education-landing-react",
+    tech: ["React", "Tailwind", "Vite", "AOS", "GitHub Actions"],
+    description:
+      "Responsive landing page for a fictional training institute, built section by section from a Figma design, then filled with complete, realistic content.",
+    highlights: [
+      "Close to the Figma design in spacing, typography and layout, from mobile to large desktop",
+      "Transparent navbar that switches its text color to stay readable over dark and light sections",
+      "Smooth anchor links that stop below the fixed navbar, with AOS scroll animations",
+      "Open Graph tags and a custom preview image for sharing on WhatsApp, Telegram and LinkedIn",
     ],
     featured: true,
   },
