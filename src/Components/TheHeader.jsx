@@ -34,7 +34,8 @@ const TheHeader = ({
   return (
     <header
       ref={headerRef}
-      className="fixed top-0 right-0 left-0 z-10 flex w-full justify-around backdrop-blur-[30px] max-md:justify-between upto-655:px-4">
+      className="fixed top-0 right-0 left-0 z-10 flex w-full justify-around backdrop-blur-[30px] max-md:justify-between upto-655:px-4"
+    >
       <div className="p-4 text-[1.1rem] font-bold text-cloud hover:scale-108 max-md:pr-0 from-1537:text-[2rem]">
         <span className="text-lavender">Saeed</span> Al-Haj Hussein
       </div>
@@ -65,7 +66,7 @@ const TheHeader = ({
             href={`#${link}`}
             aria-current={activeId === link ? "location" : undefined}
             className={clsx(
-              "h-[98%] text-[1.1rem] font-bold p-4 px-2.5 upto-655:transition-all upto-655:duration-400 upto-655:ease-in-out border-b-[0.1rem] upto-655:last:hover:border-transparent hover:border-b-lavender hover:text-lavender from-1537:text-[2rem]",
+              "h-[98%] border-b-[0.1rem] p-4 px-2.5 text-[1.1rem] font-bold hover:border-b-lavender hover:text-lavender from-1537:text-[2rem] upto-655:transition-all upto-655:duration-400 upto-655:ease-in-out upto-655:last:hover:border-transparent",
               activeId === link
                 ? "border-b-lavender text-lavender"
                 : "border-b-transparent text-cloud",
